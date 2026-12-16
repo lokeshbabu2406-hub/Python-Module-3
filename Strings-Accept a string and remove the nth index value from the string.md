@@ -29,8 +29,10 @@ print(remove(s))
 ```
 
 ## Output
+```
 sunday
 3         
-sunay 
+sunay
+```
 ## Result
 Thus the program has been successfully executed
